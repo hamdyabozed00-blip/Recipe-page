@@ -1,0 +1,224 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+} 
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 80px;
+  background-color: #f3e5d8;
+}
+.card {
+  width: 550px;
+  max-width: 736;
+  padding-top: 30px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 25px;
+
+}
+.describe .simple {
+  font-size: 30px;
+  font-weight: bold;
+  margin: 0 20px 20px 25px;
+}
+.describe .lorem {
+  margin: 0 20px 20px 25px;
+  font-weight: 400;
+  font-size: 15px;
+  color: #b9b8b4;
+  line-height: 1.3;
+  font-family: 'young serif' , serif;
+ 
+}
+.preparation {
+  padding: 20px 0 0 0;
+  width: 90%;
+  border-radius: 20px;
+  background: #fff5f7;
+  margin-bottom: 30px;
+
+  
+}
+.preparation p {
+  padding-left: 30px;
+  font-size: 25px;
+  font-weight: 900;
+  color: #7b284f;
+}
+.preparation ul {
+  padding: 10px;
+}
+.preparation li {
+  padding: 7px;
+  font-weight: bold;
+  font-family: sans-serif;
+  color: #7b284f;
+
+}
+.preparation li span {
+  color: #5f564d;
+}
+.ingrediant {
+margin-bottom: 40px;
+width: 90%;
+
+}
+.ingrediant .head {
+  padding-left: 30px;
+  font-size: 30px;
+  font-family: 'young serif' , serif;
+  color: #7b4b3d;
+
+
+}
+.ingrediant ul li {
+  padding: 8px;
+  color: rgb(58, 57, 57);
+  font-family: serif;
+}
+
+
+.ingrediant ul li::marker {
+  color:#7b4b3d ;
+}
+.hr {
+  width: 100%;
+  background-color: #b9b8b4;
+  height: 1px;
+  margin-bottom: 20px;
+
+}
+.instruction .head {
+  padding: 20px 0 20px 30px;
+  font-size: 30px;
+  font-family: 'young serif' , serif;
+  color: #7b4b3d;
+}
+.instruction ol li {
+  padding: 12px;
+  font-family: serif;
+  font-size: 17px;
+  color: rgb(85, 84, 84);
+  line-height: 1.2;
+}
+.instruction ol li::marker {
+   color:#7b4b3d ;
+   font-size: 17px;
+   font-weight: bold;
+   font-family: sans-serif;
+
+   
+}
+.instruction ol li span {
+   color: #343230;
+   font-weight: bold;
+   font-size: 18px;
+   font-family: sans-serif;
+}
+.nutrition {
+  margin-bottom: 30px;
+}
+.nutrition .head {
+  padding: 20px 0 0 15px;
+  font-size: 30px;
+  font-family: 'young serif' , serif;
+  color: #7b4b3d;
+}
+.nutrition .shows {
+  padding: 20px 0 20px 15px;
+  color: rgb(85, 84, 84);
+  font-size: 15px;
+}
+.nutrition .table .row {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px;
+}
+.nutrition .table .row .color {
+  color: #5f564d;
+  font-size: 18px;
+}
+.nutrition .table .row .result {
+  color: #5f564d;
+  font-size: 17px;
+  color: #7b284f;
+  font-weight: bold;
+  font-family: sans-serif;
+}
+
+img {
+  width: 500px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+/* إرجاع المسافة الجانبية لإظهار النقاط والأرقام */
+ul, ol {
+  padding-left: 2rem !important;
+  margin-left: 1rem !important;
+}
+
+/* إرجاع خاصية عرض عناصر القائمة للوضع الافتراضي */
+ul li, ol li {
+  display: list-item !important;
+}
+
+/* تحديد شكل النقاط للقائمة غير المترقمة */
+ul {
+  list-style-type: disc !important;
+}
+
+/* تحديد شكل الأرقام للقائمة المترقمة */
+ol {
+  list-style-type: decimal !important;
+}
+   
+
+
+/* --- . التنسيق الخاص بشاشات الموبايل (Responsive Media Query) --- */
+
+@media screen and (max-width: 600px) {
+  body {
+    padding: 0; /* إلغاء الهوامش الخارجيّة على الموبايل */
+    background-color: #ffffff; /* جعل خلفية الصفحة بيضاء مثل الكارت لتصميم الموبايل */
+  }
+
+  .card {
+    width: 100%;
+    border-radius: 0; /* إزالة حواف الكارت لتكون ملء الشاشة */
+    padding: 20px 24px;
+  }
+
+  /* صورة ملء الشاشة في الموبايل بدون حواف منحنية */
+  .img-omelette {
+    margin: -20px -24px 20px -24px; /* امتداء الصورة لأطراف الشاشة */
+  }
+
+  .img-omelette img {
+    border-radius: 0;
+  }
+
+  /* تكشيف وتنسيق أحجام الخطوط لتناسب الموبايل */
+  .describe .simple {
+    font-size: 24px;
+  }
+
+  .ingrediant .head,
+  .instruction .head,
+  .nutrition .head {
+    font-size: 22px;
+  }
+
+  /* ضبط جدول التغذية ليكون محاذاته واضحة على الشاشات الصغيرة */
+  .nutrition .table .row {
+    padding: 8px 12px;
+  }
+}
