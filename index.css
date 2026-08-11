@@ -188,13 +188,13 @@ ol {
 @media screen and (max-width: 600px) {
   body {
     padding: 0; /* إلغاء الهوامش الخارجيّة على الموبايل */
-    background-color: #ffffff; /* جعل خلفية الصفحة بيضاء مثل الكارت لتصميم الموبايل */
+    background-color: #f3e5d8;
   }
 
   .card {
-    width: 100%;
+    width: 90%;
     border-radius: 0; /* إزالة حواف الكارت لتكون ملء الشاشة */
-    padding: 20px 24px;
+    padding: 18px 21px;
   }
 
   /* صورة ملء الشاشة في الموبايل بدون حواف منحنية */
